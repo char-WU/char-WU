@@ -25,7 +25,7 @@
 |---------|-------------|-------|
 | **[Beyond Grounding: Verified Regulatory QA](https://char-wu.github.io/projects/beyond-grounding/)** | Retrieval-augmented QA over UK payments/e-money regulation, every answer is verified against the clauses it cites with Z3  | Python, RAG, Z3 |
 | **[Neural Esports Commentary Generation](https://github.com/char-WU/lol2text)** | Generates League of Legends commentary from structured gameplay events using data-to-text generation and LLM fine-tuning | Python, Transformers, PyTorch |
-| **[Faultless Document Reviewer](https://github.com/uoa-compsci399-2025-s1/capstone-project-2025-s1-team-16)** | Reviews and annotates engineering Word reports with rule-based checks; Gemini + RAG for grounded analysis | Python, LangChain, ChromaDB |
+| **[Faultless Document Reviewer](https://char-wu.github.io/projects/faultless/)** | Reviews and annotates engineering Word reports with rule-based checks; Gemini + RAG for grounded analysis | Python, LangChain, ChromaDB |
 | **[AFS-style Distributed Filesystem](https://github.com/Shanmin123/Fault-Tolerant-AFS-like-DFS)** | An AFS-inspired distributed filesystem with caching, replication, recovery, and Raft-based fault tolerance | Python, Raft |
 
 ## Background
